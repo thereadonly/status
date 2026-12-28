@@ -1,7 +1,7 @@
 url: https://sdk.codeberg.page/getBankDetailsFromIFSC
-status: up
-code: 200
-responseTime: 4011
-lastUpdated: 2026-12-27T02:08:57.080Z
+status: down
+code: 502
+responseTime: 294
+lastUpdated: 2026-12-28T02:34:44.808Z
 startTime: 2025-03-15T16:44:22.875Z
 generator: Upptime <https://github.com/upptime/upptime>
